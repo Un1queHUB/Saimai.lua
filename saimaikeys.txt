@@ -138,7 +138,7 @@ Saimai-DFW1-8068::30D
 # ==============================================================================
 # ♾️ 5. คีย์ถาวร LIFETIME - 30 คีย์
 # ==============================================================================
-Saimai-KRN9-5124::LIFETIME
+Saimai-KRN9-5124:ac5e1f500fc00d7acf231821da91b4fdaf931b1067aa97cd07f97ab9c26d606d:LIFETIME
 Saimai-MPB3-8479::LIFETIME
 Saimai-HLD7-2093::LIFETIME
 Saimai-JQT1-6547::LIFETIME
