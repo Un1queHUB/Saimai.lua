@@ -1,0 +1,170 @@
+# ==============================================================================
+# SAIMAI HUB - KEYS DATABASE (หมวดละ 30 คีย์ รวมทั้งหมด 150 คีย์)
+# รูปแบบ: Saimai-XXXX-XXXX::TAG
+# แท็กเวลา: 1M = 1 นาที | 1D = 1 วัน | 7D = 7 วัน | 30D = 30 วัน | LIFETIME = ถาวร
+# ==============================================================================
+# ==============================================================================
+# ⏱️ 1. คีย์เทส 1 นาที (นับถอยหลัง 60 วินาทีหลังเปิดใช้) - 30 คีย์
+# ==============================================================================
+Saimai-KRM4-8219::1M
+Saimai-TNP9-1047::1M
+Saimai-VBL3-0592::1M
+Saimai-XQD7-7428::1M
+Saimai-MWS1-9864::1M
+Saimai-HJR6-4105::1M
+Saimai-CFY8-5231::1M
+Saimai-DGL2-3976::1M
+Saimai-PZK5-1683::1M
+Saimai-NQV7-0459::1M
+Saimai-RSM3-8124::1M
+Saimai-YBW9-6207::1M
+Saimai-LTH4-2951::1M
+Saimai-GKP1-5738::1M
+Saimai-JFD8-8042::1M
+Saimai-WXC6-3195::1M
+Saimai-BZN2-9487::1M
+Saimai-QMH7-4513::1M
+Saimai-SVT5-0826::1M
+Saimai-KYL3-6279::1M
+Saimai-PRJ9-2741::1M
+Saimai-NDG1-8405::1M
+Saimai-FWC6-7952::1M
+Saimai-TBX4-1088::1M
+Saimai-HMK8-3624::1M
+Saimai-LVP5-9147::1M
+Saimai-JZQ2-7063::1M
+Saimai-RCN7-6381::1M
+Saimai-GYS4-5296::1M
+Saimai-WKD9-1835::1M
+# ==============================================================================
+# 📅 2. คีย์ 1 วัน (นับถอยหลัง 24 ชั่วโมงหลังเปิดใช้) - 30 คีย์
+# ==============================================================================
+Saimai-QBL5-3092::1D
+Saimai-MTP8-2746::1D
+Saimai-KVR1-6429::1D
+Saimai-HXD9-0583::1D
+Saimai-JNW4-7137::1D
+Saimai-PGS6-8204::1D
+Saimai-LCY3-1958::1D
+Saimai-DZF7-5812::1D
+Saimai-RMK2-4675::1D
+Saimai-BTH8-9341::1D
+Saimai-VXP5-6129::1D
+Saimai-GJN1-0984::1D
+Saimai-WQL7-3467::1D
+Saimai-NSD4-8251::1D
+Saimai-TCK9-5016::1D
+Saimai-FYM2-1793::1D
+Saimai-KPH6-4838::1D
+Saimai-JBR3-7502::1D
+Saimai-LWG8-1265::1D
+Saimai-MZV5-9471::1D
+Saimai-PXT1-3829::1D
+Saimai-RDL7-6044::1D
+Saimai-HCN4-2918::1D
+Saimai-GBK9-8152::1D
+Saimai-VJY2-6386::1D
+Saimai-QSM6-0723::1D
+Saimai-NWF3-4197::1D
+Saimai-TGP8-7531::1D
+Saimai-KLM1-9245::1D
+Saimai-DPR5-2689::1D
+# ==============================================================================
+# 📅 3. คีย์ 7 วัน (นับถอยหลัง 7 วันหลังเปิดใช้) - 30 คีย์
+# ==============================================================================
+Saimai-BKM7-1943::7D
+Saimai-RVP3-8527::7D
+Saimai-GTD9-4061::7D
+Saimai-LQN1-5286::7D
+Saimai-JWY6-2739::7D
+Saimai-MHS8-0492::7D
+Saimai-PXC4-9158::7D
+Saimai-KZL2-7614::7D
+Saimai-TDF5-3847::7D
+Saimai-HGR9-6271::7D
+Saimai-WBN1-8435::7D
+Saimai-VMP7-0529::7D
+Saimai-QJK3-4982::7D
+Saimai-NLT6-1256::7D
+Saimai-FCP8-7304::7D
+Saimai-DYR2-9048::7D
+Saimai-KSH5-4691::7D
+Saimai-JGM7-8125::7D
+Saimai-LTP4-0367::7D
+Saimai-MWK9-1573::7D
+Saimai-BVD6-5829::7D
+Saimai-RQN1-2794::7D
+Saimai-GXL8-3416::7D
+Saimai-PHF3-6052::7D
+Saimai-TJM5-9287::7D
+Saimai-KNC7-4163::7D
+Saimai-VBR2-1538::7D
+Saimai-QDP6-8901::7D
+Saimai-NSM4-5725::7D
+Saimai-LWY9-0842::7D
+# ==============================================================================
+# 📅 4. คีย์ 30 วัน (นับถอยหลัง 30 วันหลังเปิดใช้) - 30 คีย์
+# ==============================================================================
+Saimai-TKP8-4196::30D
+Saimai-MRL2-7531::30D
+Saimai-HVN6-0948::30D
+Saimai-JCD1-3874::30D
+Saimai-PWB7-5219::30D
+Saimai-KGF4-9602::30D
+Saimai-LQM9-2087::30D
+Saimai-BXT3-6451::30D
+Saimai-RYS5-8126::30D
+Saimai-GNP1-7393::30D
+Saimai-VDK8-0647::30D
+Saimai-QMH4-2715::30D
+Saimai-NJL6-5938::30D
+Saimai-FTR2-9182::30D
+Saimai-KWC7-3406::30D
+Saimai-LPS5-1869::30D
+Saimai-MBD9-4273::30D
+Saimai-HXR3-0527::30D
+Saimai-JKT6-7194::30D
+Saimai-PVN1-4831::30D
+Saimai-RGL8-2565::30D
+Saimai-TWM4-6908::30D
+Saimai-KDH5-5932::30D
+Saimai-LCB7-1026::30D
+Saimai-GNV2-3689::30D
+Saimai-BQP8-8413::30D
+Saimai-QST3-7157::30D
+Saimai-NKM6-0291::30D
+Saimai-VLR9-5744::30D
+Saimai-DFW1-8068::30D
+# ==============================================================================
+# ♾️ 5. คีย์ถาวร LIFETIME - 30 คีย์
+# ==============================================================================
+Saimai-KRN9-5124::LIFETIME
+Saimai-MPB3-8479::LIFETIME
+Saimai-HLD7-2093::LIFETIME
+Saimai-JQT1-6547::LIFETIME
+Saimai-PWR8-4932::LIFETIME
+Saimai-KXC5-0286::LIFETIME
+Saimai-LGM2-7161::LIFETIME
+Saimai-BVN6-3815::LIFETIME
+Saimai-RKT9-1458::LIFETIME
+Saimai-GSP4-8723::LIFETIME
+Saimai-VWD1-9307::LIFETIME
+Saimai-QNL7-6582::LIFETIME
+Saimai-NTH3-2046::LIFETIME
+Saimai-FJM8-5191::LIFETIME
+Saimai-KBD6-1479::LIFETIME
+Saimai-LRP2-9834::LIFETIME
+Saimai-MCV7-4108::LIFETIME
+Saimai-HWN5-6235::LIFETIME
+Saimai-JSL9-0761::LIFETIME
+Saimai-PGT3-4517::LIFETIME
+Saimai-KYN8-7242::LIFETIME
+Saimai-LBD1-5096::LIFETIME
+Saimai-GRK6-9384::LIFETIME
+Saimai-BTM4-2859::LIFETIME
+Saimai-QVN9-8123::LIFETIME
+Saimai-NXC5-3467::LIFETIME
+Saimai-TPG2-1781::LIFETIME
+Saimai-KML7-0915::LIFETIME
+Saimai-VHR4-6328::LIFETIME
+Saimai-DQL8-9052::LIFETIME
